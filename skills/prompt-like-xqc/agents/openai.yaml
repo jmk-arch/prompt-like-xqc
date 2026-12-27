@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Like xQc"
+  short_description: "Turn rough ideas into vivid, testable prompts"
+  default_prompt: "Use $prompt-like-xqc to turn my idea into one ready-to-use prompt with a concrete action and a clear way to check the result."
